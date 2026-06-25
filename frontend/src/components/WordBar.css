@@ -1,0 +1,122 @@
+.wordbar {
+  width: min(860px, 92vw);
+  min-height: 78px;
+  display: grid;
+  grid-template-columns: 78px 1fr auto;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 14px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 22px;
+  color: #e5eefb;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.88), rgba(15, 23, 42, 0.72));
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.32);
+  backdrop-filter: blur(18px);
+}
+
+.wordbar-timer {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timer-placeholder {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed rgba(125, 211, 252, 0.55);
+  border-radius: 50%;
+  color: #7dd3fc;
+  background: rgba(2, 6, 23, 0.35);
+  font-weight: 900;
+}
+
+.clock {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  border: 1px solid rgba(125, 211, 252, 0.55);
+  border-radius: 50%;
+  background: rgba(2, 6, 23, 0.58);
+}
+
+.hand {
+  position: absolute;
+  width: 43%;
+  height: 2px;
+  top: 50%;
+  left: 50%;
+  background: #e0f2fe;
+  transform-origin: 0 50%;
+  z-index: 1;
+}
+
+.second-hand {
+  background: #5eead4;
+}
+
+.center-dot {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  background: #5eead4;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.timer-text {
+  position: absolute;
+  right: -8px;
+  bottom: -8px;
+  min-width: 30px;
+  padding: 4px 6px;
+  border-radius: 10px;
+  color: #052e2b;
+  background: #5eead4;
+  font-size: 0.82rem;
+  font-weight: 900;
+  text-align: center;
+  z-index: 3;
+}
+
+.wordbar-copy {
+  min-width: 0;
+  text-align: center;
+}
+
+.wordbar-title,
+.wordbar-word {
+  margin: 0;
+}
+
+.wordbar-title {
+  color: #7dd3fc;
+  font-size: 0.82rem;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+.wordbar-word {
+  margin-top: 3px;
+  color: #f8fafc;
+  font-family: "Fredoka", "Nunito", Arial, sans-serif;
+  font-size: 1.55rem;
+  font-weight: 900;
+}
+
+.wordbar-badge {
+  padding: 9px 12px;
+  border: 1px solid rgba(94, 234, 212, 0.28);
+  border-radius: 999px;
+  color: #5eead4;
+  background: rgba(20, 184, 166, 0.14);
+  font-size: 0.82rem;
+  font-weight: 900;
+}

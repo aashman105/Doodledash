@@ -1,0 +1,63 @@
+.empty {
+  opacity: 0;
+}
+
+.home-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#icon-cross {
+  margin-left: auto;
+  color: #ff6b57;
+  cursor: pointer;
+}
+
+#icon-cross:hover {
+  color: #d94835;
+}
+
+.home-h1,
+.how-h1 {
+  margin: 0;
+  color: #243447;
+  font-family: "Fredoka", "Nunito", Arial, sans-serif;
+  font-size: 1.35rem;
+}
+
+.main-container-home,
+.main-container-how {
+  position: fixed;
+  top: 120px;
+  right: 96px;
+  z-index: 30;
+  width: min(420px, 86vw);
+  padding: 22px;
+  border: 3px solid #243447;
+  border-radius: 22px;
+  color: #243447;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 18px 45px rgba(36, 52, 71, 0.22);
+}
+
+.main-container-how {
+  top: 70px;
+}
+
+.paragraph-home,
+.paragraph-how {
+  margin: 18px 0 0;
+  color: #516171;
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1.55;
+}
+
+.paragraph-how {
+  padding-left: 22px;
+}
+
+.paragraph-how li {
+  margin-bottom: 10px;
+}

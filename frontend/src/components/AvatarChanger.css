@@ -1,0 +1,30 @@
+.avatar-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 16px 0;
+}
+
+.avatar-img {
+  width: 150px;
+  height: 150px;
+  margin: 0;
+  border: 3px solid #243447;
+  border-radius: 28px;
+  background: #dff6e8;
+  box-shadow: 8px 8px 0 rgba(36, 52, 71, 0.14);
+}
+
+.arrow-button-changer {
+  width: 46px;
+  height: 46px;
+  border: 3px solid #243447;
+  border-radius: 14px;
+  color: #243447;
+  background: #ffd166;
+  font-size: 1.6rem;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 4px 4px 0 rgba(36, 52, 71, 0.18);
+}
